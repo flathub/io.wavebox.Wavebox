@@ -117,10 +117,10 @@ modules:
       - install -Dm 644 io.wavebox.Wavebox.svg /app/share/icons/hicolor/scalable/apps/io.wavebox.Wavebox.svg
     sources:
       - type: extra-data
-        url: https://download.wavebox.app/stable/linux/tar/Wavebox_158.3.43-2.tar.gz
-        sha256: 3d802ff0df9546e18de87b06a828dfb0131232e65003f1185cc2f90d92403219
+        url: https://download.wavebox.app/stable/linux/tar/Wavebox_159.3.49-2.tar.gz
+        sha256: 5d0f06975f802c3aab4f6d61828e26671b83b736da7222637c8251d24fbbab3c
         filename: wavebox.tar.gz
-        size: 302438002
+        size: 303494761
         only-arches: [x86_64]
         x-checker-data:
           type: rotating-url
